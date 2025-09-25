@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "468512688683",
+    "project_id": "star-wars-shop-beb0f",
+    "storage_bucket": "star-wars-shop-beb0f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:468512688683:android:bc2dea6a0751159159386e",
+        "android_client_info": {
+          "package_name": "com.example.star_wars_shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqCVNLrpzjqEN7fda4JXMyV_YfXn0MHeQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

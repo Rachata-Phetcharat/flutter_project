@@ -1,0 +1,25 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "star-wars-shop-beb0f",
+          "appId": "1:468512688683:android:bc2dea6a0751159159386e",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "star-wars-shop-beb0f",
+          "configurations": {
+            "android": "1:468512688683:android:bc2dea6a0751159159386e",
+            "ios": "1:468512688683:ios:2ce1414e06293de459386e",
+            "macos": "1:468512688683:ios:2ce1414e06293de459386e",
+            "web": "1:468512688683:web:2cf6746c9ea6540e59386e",
+            "windows": "1:468512688683:web:9ed9d13636ddcfae59386e"
+          }
+        }
+      }
+    }
+  }
+}
